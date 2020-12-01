@@ -35,11 +35,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product added | No changes to be made|
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Product added | No changes to be made|
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  Product added| No changes to be made|
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  Product added| No changes to be made|
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  Product added| No changes to be made|
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
 | 08 | Remove Product | id = 113| Product removed |  | |
