@@ -59,4 +59,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
-* Stock manager provide access to the Stock ArrayList
+This Application isn’t suitable for use is the real world as it can’t store the Stock once you have closed down the application. For this reason, the application must be left running indefinitely. To fix this issue the app can store all the data into a notepad which can be read and written into.
+A big concern of this application is that it has no security checks as anyone is allowed to order stock once they have gained access to the application.
+Another problem is that it can’t warn or restock low products automatically and needs user input to check for these. A Fix to this problem would be that when ever an item is sold it runs the low stock code allowing it to restock automatically.
+One problem when searching for a product is that you need to type the product name using the correct syntax, if this is not done the app can’t find the product. A way to fix this would be whenever it looks for a product it will change all the character into uppercase allowing the characters to be matched.
+The app should also be more user friendly as one a method has finished running it will direct the user back to the menu making it hard to look at the results of the method. This can be fixed by a simple back command that allows the user to choose when they want to go back to the menu and not lead them back to it right after a method has finished running.
+One positive about the app is that it is fairly simple to use. This is as it uses simple inputs that are also explained allowing nearly anyone to use this application with too much training.
