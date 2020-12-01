@@ -1,0 +1,62 @@
+# App05: Product Stock Application (with console based UI)
+*Students need to take a copy of this wiki page for their documentation, See [Wiki Documentation](https://github.com/BNU-CO452/BlueJ-Apps/wiki/CO452-Wiki-Documentation) which has a link to a video demonstration*
+## Description
+This is the first BlueJ application that will offer a user interface so that the application can be run by a user without using the BlueJ Object Bench.  It is based on the Stock Manager which contained a list of products that were being stocked and sold.
+
+This application uses the **StockManager** and **Product** classes from App04 and adds a user interface class **StockApp** and a **Program** class which can be used to run the application without having to create any objects first.
+
+The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
+
+![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
+
+## Program Design
+### UML: Use Case Diagram
+![UML: Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/UCD-App05.jpg)
+
+### UML: Class Diagram (10 marks)
+I have investigated the different Java IDEs (Integrated Development Environments) as some of them support UML, and in particular JDeveloper by Oracle can be used to easily create a full class diagram (see below).  JDeveloper also can create use case, sequence and activity diagrams.  It is also free.
+
+[Best Java IDEs for 2020](https://github.com/BNU-CO452/BlueJ-Apps/wiki/Java-IDEs)   
+
+#### BlueJ Extensions
+Please watch this short video (10 mins) on how to extend BlueJ so that it can produce a more detailed Class diagram, however it is difficult to product and has no ability to show the relationships between the classes.  The multi-project workspace extension, is in my view worth installing and I use it all the time.  Similarly adding getter/setters automatically is worth using.    
+[Installing BlueJ Extensions Video](https://www.youtube.com/watch?v=x3p01Eh-kTY&feature=youtu.be&ab_channel=DerekPeacock)
+#### Visual Paradigm
+Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition.   
+
+Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
+
+*The student must replace this UML diagram with their own class diagram!*
+
+![UML: Class Diagram](https://github.com/BNU-Comp-Ronan/BlueJ-PartA/blob/master/images/UML_App05.jpg)   
+## Testing
+
+### Black Box Testing (10 marks)
+*The student must complete the following black box tests.  The actual product and id can be changed*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
+| 08 | Remove Product | id = 113| Product removed |  | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
+| 10 | Print All Products | Print Chosen | 4 products listed |  | |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+
+*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
+
+[Tests 1 to 7.txt]()   
+[Tests 8 to 17.txt]()   
+
+## Evaluation (10  Marks)
+* Stock manager provide access to the Stock ArrayList
