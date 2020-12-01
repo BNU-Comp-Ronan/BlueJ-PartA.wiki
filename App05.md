@@ -55,8 +55,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[Tests 1 to 7.txt](https://github.com/BNU-Comp-Ronan/BlueJ-PartA/blob/master/app05-stock/Testing1-7.txt)   
+[Tests 8 to 10.txt](https://github.com/BNU-Comp-Ronan/BlueJ-PartA/blob/master/app05-stock/Testing8-10.txt)
+[Tests 11 to 14.txt](https://github.com/BNU-Comp-Ronan/BlueJ-PartA/blob/master/app05-stock/testing11-14.txt)  
+[Tests 15 to 17.txt](https://github.com/BNU-Comp-Ronan/BlueJ-PartA/blob/master/app05-stock/Testing15-17.txt)     
 
 ## Evaluation (10  Marks)
 This Application isn’t suitable for use is the real world as it can’t store the Stock once you have closed down the application. For this reason, the application must be left running indefinitely. To fix this issue the app can store all the data into a notepad which can be read and written into. 
