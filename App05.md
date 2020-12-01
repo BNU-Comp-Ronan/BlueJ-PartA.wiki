@@ -40,10 +40,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  Product added| No changes to be made|
 | 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  Product added| No changes to be made|
 | 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  Product added| No changes to be made|
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Error Message | No changes to be made |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Error Message | No changes to be made|
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Product Added | Need to add a check to see if the name is blank.|
 | 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error Message | No changes to be made|
 | 10 | Print All Products | Print Chosen | 4 products listed |  | |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
