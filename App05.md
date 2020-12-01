@@ -45,9 +45,9 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 08 | Remove Product | id = 113| Product removed |  | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error Message | No changes to be made|
 | 10 | Print All Products | Print Chosen | 15 products listed | 15 Products listed | No changes to be made|
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | 8 Products Delivered | No changes to be made|
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error Message | No changes to be made|
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Sold 2 products and stock decresed by 2 |No changes to be made |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
